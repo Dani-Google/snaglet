@@ -212,7 +212,6 @@ export function registerThreadCrudRoutes(router: Router): void {
           HTTP_STATUS.BAD_REQUEST
         );
       }
-      
       const title = asNonEmptyString(body.title);
       const projectId = readProjectId(body);
       const sortOrder = readSortOrder(body);
